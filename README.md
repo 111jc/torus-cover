@@ -1,5 +1,7 @@
 # 五个二元 de Bruijn 覆盖阵列与汉明行约束下的精确界
 
+复现包 v1.0.0 已在 Zenodo 归档，版本 DOI 为 `10.5281/zenodo.24741946`。[Zenodo 归档](https://doi.org/10.5281/zenodo.24741946) · [GitHub Release](https://github.com/111jc/torus-cover/releases/tag/v1.0.0)
+
 [中文阅读稿](paper/zh.pdf) · [英文阅读稿](paper/en.pdf) · [本次运行日志](review/run.log)
 
 五个覆盖阵列的面积为 145、40、606、114、280。对最后一个实例，要求每个水平七位窗属于指定循环汉明码时，最小面积恰为 280。
