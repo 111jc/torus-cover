@@ -1,0 +1,96 @@
+{
+  "arrays": [
+    {
+      "window": "2x5",
+      "radius": 1,
+      "shape": "29x5",
+      "area": 145,
+      "targets": 1024,
+      "distinct_windows": 145,
+      "exact_distance_counts": [
+        145,
+        879
+      ],
+      "window_multiplicities": {
+        "1": 145
+      }
+    },
+    {
+      "window": "2x5",
+      "radius": 2,
+      "shape": "8x5",
+      "area": 40,
+      "targets": 1024,
+      "distinct_windows": 40,
+      "exact_distance_counts": [
+        40,
+        360,
+        624
+      ],
+      "window_multiplicities": {
+        "1": 40
+      }
+    },
+    {
+      "window": "2x6",
+      "radius": 1,
+      "shape": "101x6",
+      "area": 606,
+      "targets": 4096,
+      "distinct_windows": 596,
+      "exact_distance_counts": [
+        596,
+        3500
+      ],
+      "window_multiplicities": {
+        "1": 588,
+        "2": 6,
+        "3": 2
+      }
+    },
+    {
+      "window": "2x6",
+      "radius": 2,
+      "shape": "19x6",
+      "area": 114,
+      "targets": 4096,
+      "distinct_windows": 111,
+      "exact_distance_counts": [
+        111,
+        1266,
+        2719
+      ],
+      "window_multiplicities": {
+        "1": 108,
+        "2": 3
+      }
+    },
+    {
+      "window": "2x7",
+      "radius": 2,
+      "shape": "40x7",
+      "area": 280,
+      "targets": 16384,
+      "distinct_windows": 256,
+      "exact_distance_counts": [
+        256,
+        3584,
+        12544
+      ],
+      "window_multiplicities": {
+        "1": 252,
+        "7": 4
+      }
+    }
+  ],
+  "hamming_structure": {
+    "code_size": 16,
+    "minimum_distance": 3,
+    "ordered_pairs": 256,
+    "orbit_sizes": {
+      "1": 4,
+      "7": 36
+    },
+    "single_row_deletions_with_counterexample": 40
+  }
+}

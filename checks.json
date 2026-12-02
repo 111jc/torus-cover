@@ -1,0 +1,4 @@
+[
+  {"args":["python","reproduce.py"]},
+  {"args":["python","../checks/printed_rows.py"]}
+]

@@ -1,0 +1,4 @@
+version=1
+archive=Liang-Torus-Cover-v1.0.zip
+archive_sha256=1c48d84caaee202b826a8dd613f9da6db99f7acd0217489eec947e07815e32da
+salt_hex=8d8779d7f51877de45411979ab34912094ed351f620cd60fd8f37919add2e319

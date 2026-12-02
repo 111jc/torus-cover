@@ -1,0 +1,9 @@
+name = "torus-cover"
+version = "1.0.0"
+defaultTargets = ["TorusCover"]
+
+[[lean_lib]]
+name = "Formal"
+
+[[lean_lib]]
+name = "TorusCover"

@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\input{style}
+\hypersetup{pdftitle={Five small binary de Bruijn covering arrays and a sharp Hamming row bound}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\rowlab}{Hexadecimal row words in vertical order}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Five small binary de Bruijn covering arrays\\[3pt]
+and a sharp Hamming row bound\par}
+\vspace{10pt}
+{\large Jiacong Liang (梁家聪)}\\[4pt]
+2 December 2026
+\end{center}
+\begin{abstract}
+We construct five binary toroidal arrays whose two-row windows cover all target patterns at prescribed Hamming radii. For a $2\times7$ window and radius two, a $40\times7$ array has area 280, compared with 506 in an explicit construction of Chee, Etzion, Ta and Vu. We prove sharpness under a local constraint on every horizontal seven-bit window. If all such windows belong to the cyclic binary $[7,4,3]$ Hamming code, then every covering rectangle has at least 40 rows and its width is divisible by seven. The lower bound comes from 40 simultaneous rotation classes of ordered pairs of codewords. Four further arrays have areas 145, 40, 606 and 114. Lean 4 checks the constructions, their exact covering radii and the restricted minimum.
+\end{abstract}
+\noindent\textbf{Keywords.} de Bruijn covering array, Hamming code, toroidal window, covering radius, formal proof.
+
+\section{The finite covering problem}
+A binary $h\times w$ array is read periodically in both directions. For every start $(i,j)$ take the two consecutive rows and $n$ consecutive columns, allowing the window to cross either boundary. Let $A(2,n,R)$ be the least $hw$ such that each of the $2^{2n}$ binary target windows differs from some array window in at most $R$ cells. The one-dimensional analogue was studied by Chung and Cooper \cite{cc}. Chee et al.\ formulated the rectangular problem \cite{isit} and asked for smaller arrays and lower bounds \cite[Section 8, problem 4]{dcc}.
+
+\begin{theorem}\label{th:five}
+For each row of Table~\ref{tab:areas}, the indicated torus has covering radius exactly $R$. Its area gives an upper bound on $A(2,n,R)$.
+\end{theorem}
+
+\begin{table}[h!]\centering
+\caption{Explicit period rectangles and reference areas for the same window and radius.}\label{tab:areas}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Window & $R$ & Rectangle & Area & Reference area\\\midrule
+\tablebody\bottomrule\end{tabular}
+\end{table}
+The first three reference values are the smallest areas explicitly listed in their rows of \cite[Table II, author version]{isit}. The last two are Examples 25 and 26 of \cite{dcc}. The reductions compare these particular constructions. The unrestricted minima remain undetermined by our proofs.
+
+\newpage
+\section{When all ordered pairs of codewords are forced}
+Write $d$ for the Hamming distance between two rows. The distance of two stacks of rows is the sum of their row distances. The following observation applies to any number of rows.
+
+\begin{lemma}\label{lem:private}
+Let $C$ cover a row alphabet $X$ at radius $r$. Suppose that for each $c\in C$ there is a row $p_c$ with $d(p_c,c)=r$ and $d(p_c,b)>r$ for all $b\in C$ different from $c$. For $\mathcal W\subseteq C^m$, every target in $X^m$ is within distance $mr$ of $\mathcal W$ if and only if $\mathcal W=C^m$.
+\end{lemma}
+\begin{proof}
+If all codeword stacks occur, approximate the target one row at a time. Conversely, for $(c_1,\ldots,c_m)$ use the target $(p_{c_1},\ldots,p_{c_m})$. Every competing stack costs at least $r$ in each row, and a change of codeword in any row costs strictly more there. Consequently the only stack within $mr$ is the prescribed one.
+\end{proof}
+
+Regard a row $a$ as the coefficients of a polynomial over $\FF_2$, starting at degree zero. Let $\HH$ consist of the multiples of $g(X)=1+X+X^3$ of degree less than seven, including zero. A horizontal shift preserves $\HH$ because $g$ divides $X^7+1$. The polynomial $g$ is irreducible over $\FF_2$, and a root has order seven in $\FF_8^\times$. No monomial or sum of two distinct monomials of degree below seven vanishes at that root. Thus the minimum distance is three, attained by $g$. The sixteen radius-one balls about $\HH$ are disjoint and contain $16(1+7)=128$ words in total. For Lemma~\ref{lem:private} one may flip the lowest bit of each codeword to obtain $p_c$.
+
+\begin{theorem}\label{th:sharp}
+Suppose a binary torus of positive periods $h,w$ covers $2\times7$ targets at radius two, and every horizontal seven-bit window belongs to $\HH$. Then $h\ge40$, $7\mid w$ and $hw\ge280$. All three bounds are attained together by $h=40$, $w=7$.
+\end{theorem}
+\begin{proof}[Lower bound]
+Let $\rho$ be the shift that reads a row one position to the right. If a horizontal window reads $a$, the next window and $\rho a$ agree in their first six coordinates. They belong to $\HH$ and hence coincide. Induction gives $\rho^ja$ at offset $j$.
+
+By Lemma~\ref{lem:private}, all $16^2$ ordered pairs in $\HH^2$ must occur. Within a fixed band of adjacent physical rows, moving horizontally rotates both words by the same amount. Of the 256 pairs, four consist of two constant words and have orbit size one. Each of the other 252 has size seven because seven is prime. There are $4+252/7=40$ orbits, and each vertical start supplies just one. Some window contains the nonconstant word $g$. Horizontal periodicity takes it back to itself after $w$ shifts, so $7\mid w$. This proves the lower bound. The construction on the next page attains it.
+\end{proof}
+
+\newpage
+\section{Realizing all forty orbits on one torus}
+The rows of $\HH$ have four necklaces (rotation classes), represented in decimal by $0,127,11,29$. Form a directed multigraph on these necklaces. An edge is the simultaneous orbit of $(a,b)\in\HH^2$, directed from $[a]$ to $[b]$. With vertices in the order just given, its edge multiplicities are
+\[
+ \begin{pmatrix}1&1&1&1\\1&1&1&1\\1&1&7&7\\1&1&7&7\end{pmatrix}.
+\]
+For two nonconstant necklaces there are seven relative phases. If either necklace is constant there is only one. All vertices communicate and have equal in- and outdegrees. Take an Euler circuit starting at $[0]$. Given the current physical row $a$, rotate the representative of the next edge until its first word is $a$, and append the resulting second word. The closing row is $0$ because $[0]$ is a singleton. Remove this repeated endpoint to obtain a cyclic list of 40 rows. The seven horizontal phases of each band realize its edge orbit. All codeword pairs occur, so Lemma~\ref{lem:private} proves coverage.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.95\linewidth]{rows.pdf}
+\caption{One $40\times7$ torus, divided into consecutive groups of ten rows. Black denotes 1. The left label is the row index and the right label is its integer value, with bit zero in column zero. Row 39 is followed by row 0.}\label{fig:grid}
+\end{figure}
+
+There are 256 distinct windows on this torus. Each pair with a nonconstant row occurs once, and each constant pair occurs seven times. For example, if each target row has just bit zero set, rows 39 and 0 give two zero words. Each target row has nearest-codeword distance one, so the resulting distance two is optimal. A target row is either one of 16 codewords or one of 112 words at distance one. The two target rows choose independently, giving $16^2=256$, $2\cdot16\cdot112=3584$ and $112^2=12544$ target patterns at nearest distances zero, one and two.
+
+Stelldinger's construction of de Bruijn rings also lifts an Euler circuit on rotation classes \cite[Section 4]{ring}. It selects aperiodic patterns for exact occurrence. In the present graph the four periodic pairs are required by the distance-two condition and account for $4(7-1)=24$ positions beyond the 256 distinct windows. The unrestricted problem retains a gap. Gijswijt and Polak give $K_2(14,2)\ge170$ for arbitrary covering codes \cite[Table 1]{sdp}. Since the distinct windows form such a code, that published bound and our construction give $170\le A(2,7,2)\le280$.
+
+\newpage
+\section{The four search arrays and their verification}
+For width $n$, changing one physical row alters two bands of adjacent rows. The search stores the orbits of binary target pairs under simultaneous rotation. For a trial row replacement, it counts how many target orbits still have no representative within radius $R$ of any window. It chooses a replacement minimizing that count among changes at the selected row. Random restarts and occasional acceptance of an increase allow the search to leave local minima. Earlier heuristic searches also give improvements for one-dimensional covering sequences \cite{rosin}. Recent constructions of covering sequences and sequence codes \cite{ta,etz} provide additional one-dimensional comparisons. Here both the search and the checks use rectangular windows.
+
+The following row words suffice to reproduce the four arrays. Read the list from left to right and then down. In a width-$n$ row $v$, column $j$ is bit $j$ of $v$, starting at the least significant bit. The last row wraps to the first.
+
+\begin{center}\footnotesize\input{rowlists}\end{center}
+
+\begin{table}[h!]\centering
+\caption{Counts of targets by distance to the closest window. A dash denotes zero.}
+\begin{tabular}{@{}lrrrr@{}}\toprule Window & $R$ & Distance 0 & Distance 1 & Distance 2\\\midrule
+\distbody\bottomrule\end{tabular}
+\end{table}
+For each of the four search arrays, a certificate supplies a starting cell for every target. Lean recomputes the two distances at that cell from the row words and checks the two index bounds. To prove that each stated radius is exact, Lean also verifies a target with no window at distance $R-1$ or less. For the five table rows in order, the witnesses as decimal row pairs are $(0,0),(0,0),(0,0),(0,7),(1,1)$. The associated search arrays prove upper bounds regardless of how the search selected them.
+
+\newpage
+\section{Reproducibility and research record}
+The companion archive contains the five arrays in \ident{arrays.json}, the finite search, an Euler-tour generator and the Lean project. The formal entry points are \ident{private_product_iff} for Lemma~\ref{lem:private}, \ident{exact_local_area} for Theorem~\ref{th:sharp} with arbitrary rectangular periods, and \ident{exact_radii} for all five covering radii. The coordinate theorem \ident{phase_bit} identifies each rotated bit with the corresponding periodically addressed column. Run \ident{lake build} with Lean 4.19.0. The additional command \ident{lake env lean --run Replay.lean} rechecks the safe project declarations over the standard library.
+
+An independent Python implementation reads a rectangular grid of cells, enumerates all cyclic windows, and runs a multi-source breadth-first search on the binary cube from the distinct windows. It cross-checks each distance against a direct minimum over all windows. This yields the counts on the preceding page and checks all $26\,624$ array--target cases. The external published lower bound 170 is used for context and is cited separately.
+
+\paragraph{Contribution and AI disclosure.}
+Jiacong Liang commissioned the investigation and specified the requirement for a formal proof. OpenAI Codex selected the problem, developed the constructions, wrote the proofs and verification programs, and drafted the manuscript. This version is prepared for the named author's review.
+
+\input{references}
+\end{document}

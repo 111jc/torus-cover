@@ -1,0 +1,372 @@
+{
+  "cutoff": "2026-12-02",
+  "source": "OpenAlex",
+  "queries": [
+    {
+      "kind": "cited",
+      "input": "10.1109/ISIT57864.2024.10619219",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4401692004%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 3,
+      "inspected_metadata": [
+        {
+          "date": "2026-07-16",
+          "title": "Covering Sequences and Covering-Sequences Codes",
+          "doi": "https://doi.org/10.48550/arxiv.2607.14840",
+          "id": "https://openalex.org/W7169507164"
+        },
+        {
+          "date": "2025-09-25",
+          "title": "Constructions of covering sequences and 2D-sequences",
+          "doi": "https://doi.org/10.1007/s10623-025-01726-5",
+          "id": "https://openalex.org/W4414523919"
+        },
+        {
+          "date": "2025-01-10",
+          "title": "On Nearly Perfect Covering Codes",
+          "doi": "https://doi.org/10.1109/tit.2025.3528303",
+          "id": "https://openalex.org/W4406260760"
+        }
+      ]
+    },
+    {
+      "kind": "cited",
+      "input": "10.1007/s10623-025-01726-5",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4414523919%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 6,
+      "inspected_metadata": [
+        {
+          "date": "2026-09-01",
+          "title": "Near-optimal covering sequences",
+          "doi": "https://doi.org/10.1007/s10623-026-01934-7",
+          "id": "https://openalex.org/W7166698399"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "Covering Sequences and Covering-Sequences Codes",
+          "doi": "https://doi.org/10.48550/arxiv.2607.14840",
+          "id": "https://openalex.org/W7169507164"
+        },
+        {
+          "date": "2026-07-15",
+          "title": "Optimal Non-Binary Single-Track Gray Code",
+          "doi": "https://doi.org/10.48550/arxiv.2607.13588",
+          "id": "https://openalex.org/W7168511013"
+        },
+        {
+          "date": "2026-06-01",
+          "title": "Binary and Non-Binary Self-Dual Sequences and Maximum Period Single-Track Gray Codes",
+          "doi": "https://doi.org/10.1109/isit62367.2026.11654170",
+          "id": "https://openalex.org/W4417292209"
+        },
+        {
+          "date": "2025-12-19",
+          "title": "Multiset Combinatorial Gray Codes With Application to Proximity Sensor Networks",
+          "doi": "https://doi.org/10.1109/tit.2025.3646470",
+          "id": "https://openalex.org/W4417508780"
+        },
+        {
+          "date": "2025-05-29",
+          "title": "Using Reasoning Models to Generate Search Heuristics that Solve Open Instances of Combinatorial Design Problems",
+          "doi": "https://doi.org/10.48550/arxiv.2505.23881",
+          "id": "https://openalex.org/W4414855602"
+        }
+      ]
+    },
+    {
+      "kind": "cited",
+      "input": "10.1016/j.jcta.2025.106030",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4408009993%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 2,
+      "inspected_metadata": [
+        {
+          "date": "2026-07-02",
+          "title": "PuzzlePoles: Cylindrical Fiducial Markers Based on the PuzzleBoard Pattern",
+          "doi": "https://doi.org/10.1007/978-3-032-26319-3_3",
+          "id": "https://openalex.org/W7169786924"
+        },
+        {
+          "date": "2025-04-24",
+          "title": "PuzzleBoard: A New Camera Calibration Pattern with Position Encoding",
+          "doi": "https://doi.org/10.1007/978-3-031-85187-2_21",
+          "id": "https://openalex.org/W4409704202"
+        }
+      ]
+    },
+    {
+      "kind": "cited",
+      "input": "10.48550/arXiv.2404.13674",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4401692004%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 3,
+      "inspected_metadata": [
+        {
+          "date": "2026-07-16",
+          "title": "Covering Sequences and Covering-Sequences Codes",
+          "doi": "https://doi.org/10.48550/arxiv.2607.14840",
+          "id": "https://openalex.org/W7169507164"
+        },
+        {
+          "date": "2025-09-25",
+          "title": "Constructions of covering sequences and 2D-sequences",
+          "doi": "https://doi.org/10.1007/s10623-025-01726-5",
+          "id": "https://openalex.org/W4414523919"
+        },
+        {
+          "date": "2025-01-10",
+          "title": "On Nearly Perfect Covering Codes",
+          "doi": "https://doi.org/10.1109/tit.2025.3528303",
+          "id": "https://openalex.org/W4406260760"
+        }
+      ]
+    },
+    {
+      "kind": "cited",
+      "input": "10.48550/arXiv.2502.08424",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4414523919%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 6,
+      "inspected_metadata": [
+        {
+          "date": "2026-09-01",
+          "title": "Near-optimal covering sequences",
+          "doi": "https://doi.org/10.1007/s10623-026-01934-7",
+          "id": "https://openalex.org/W7166698399"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "Covering Sequences and Covering-Sequences Codes",
+          "doi": "https://doi.org/10.48550/arxiv.2607.14840",
+          "id": "https://openalex.org/W7169507164"
+        },
+        {
+          "date": "2026-07-15",
+          "title": "Optimal Non-Binary Single-Track Gray Code",
+          "doi": "https://doi.org/10.48550/arxiv.2607.13588",
+          "id": "https://openalex.org/W7168511013"
+        },
+        {
+          "date": "2026-06-01",
+          "title": "Binary and Non-Binary Self-Dual Sequences and Maximum Period Single-Track Gray Codes",
+          "doi": "https://doi.org/10.1109/isit62367.2026.11654170",
+          "id": "https://openalex.org/W4417292209"
+        },
+        {
+          "date": "2025-12-19",
+          "title": "Multiset Combinatorial Gray Codes With Application to Proximity Sensor Networks",
+          "doi": "https://doi.org/10.1109/tit.2025.3646470",
+          "id": "https://openalex.org/W4417508780"
+        },
+        {
+          "date": "2025-05-29",
+          "title": "Using Reasoning Models to Generate Search Heuristics that Solve Open Instances of Combinatorial Design Problems",
+          "doi": "https://doi.org/10.48550/arxiv.2505.23881",
+          "id": "https://openalex.org/W4414855602"
+        }
+      ]
+    },
+    {
+      "kind": "cited",
+      "input": "10.48550/arXiv.2405.03309",
+      "query": "https://api.openalex.org/works?filter=cites%3AW4408009993%2Cto_publication_date%3A2026-12-02&per_page=100&sort=publication_date%3Adesc",
+      "hits_reported": 2,
+      "inspected_metadata": [
+        {
+          "date": "2026-07-02",
+          "title": "PuzzlePoles: Cylindrical Fiducial Markers Based on the PuzzleBoard Pattern",
+          "doi": "https://doi.org/10.1007/978-3-032-26319-3_3",
+          "id": "https://openalex.org/W7169786924"
+        },
+        {
+          "date": "2025-04-24",
+          "title": "PuzzleBoard: A New Camera Calibration Pattern with Position Encoding",
+          "doi": "https://doi.org/10.1007/978-3-031-85187-2_21",
+          "id": "https://openalex.org/W4409704202"
+        }
+      ]
+    },
+    {
+      "kind": "search",
+      "input": "\"de Bruijn covering arrays\"",
+      "query": "https://api.openalex.org/works?search=%22de+Bruijn+covering+arrays%22&filter=to_publication_date%3A2026-12-02&per_page=25",
+      "hits_reported": 1,
+      "inspected_metadata": [
+        {
+          "date": "2024-07-07",
+          "title": "On de Bruijn Covering Sequences and Arrays",
+          "doi": "https://doi.org/10.1109/isit57864.2024.10619219",
+          "id": "https://openalex.org/W4401692004"
+        }
+      ]
+    },
+    {
+      "kind": "search",
+      "input": "\"covering 2D-sequences\"",
+      "query": "https://api.openalex.org/works?search=%22covering+2D-sequences%22&filter=to_publication_date%3A2026-12-02&per_page=25",
+      "hits_reported": 1,
+      "inspected_metadata": [
+        {
+          "date": "2025-09-25",
+          "title": "Constructions of covering sequences and 2D-sequences",
+          "doi": "https://doi.org/10.1007/s10623-025-01726-5",
+          "id": "https://openalex.org/W4414523919"
+        }
+      ]
+    },
+    {
+      "kind": "search",
+      "input": "\"de Bruijn\" \"covering\" \"Hamming\" \"torus\"",
+      "query": "https://api.openalex.org/works?search=%22de+Bruijn%22+%22covering%22+%22Hamming%22+%22torus%22&filter=to_publication_date%3A2026-12-02&per_page=25",
+      "hits_reported": 31,
+      "inspected_metadata": [
+        {
+          "date": "1981-01-01",
+          "title": "Packing and covering in combinatorics",
+          "doi": "https://doi.org/10.1016/0012-365x(81)90149-7",
+          "id": "https://openalex.org/W4210350791"
+        },
+        {
+          "date": "2025-11-03",
+          "title": "DOMINATION AND FAULT TOLERANCE IN INTERCONNECTION NETWORKS",
+          "doi": "https://doi.org/10.12732/ijam.v38i9s.845",
+          "id": "https://openalex.org/W4416105215"
+        },
+        {
+          "date": "2025-09-25",
+          "title": "Constructions of covering sequences and 2D-sequences",
+          "doi": "https://doi.org/10.1007/s10623-025-01726-5",
+          "id": "https://openalex.org/W4414523919"
+        },
+        {
+          "date": "2026-10-26",
+          "title": "On the Existence of Complete Coverings of Lee Spheres",
+          "doi": "https://doi.org/10.48550/arxiv.2610.34805",
+          "id": "https://openalex.org/W7223908960"
+        },
+        {
+          "date": "2026-01-01",
+          "title": "Faster Algorithms for Shortest Unique or Absent Substrings",
+          "doi": "https://doi.org/10.4230/lipics.swat.2026.13",
+          "id": "https://openalex.org/W7163868791"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Faster Algorithms for Shortest Unique or Absent Substrings",
+          "doi": "https://doi.org/10.48550/arxiv.2605.04826",
+          "id": "https://openalex.org/W7160490150"
+        },
+        {
+          "date": "2016-05-25",
+          "title": "Data center interconnection networks are not hyperbolic",
+          "doi": "https://doi.org/10.1016/j.tcs.2016.05.025",
+          "id": "https://openalex.org/W2404409149"
+        },
+        {
+          "date": "2011-01-01",
+          "title": "Outer billiards on the Penrose kite: Compactification and renormalization",
+          "doi": "https://doi.org/10.3934/jmd.2011.5.473",
+          "id": "https://openalex.org/W2058413963"
+        },
+        {
+          "date": "2025-04-24",
+          "title": "PuzzleBoard: A New Camera Calibration Pattern with Position Encoding",
+          "doi": "https://doi.org/10.1007/978-3-031-85187-2_21",
+          "id": "https://openalex.org/W4409704202"
+        },
+        {
+          "date": "2020-04-23",
+          "title": "Quasiperiodic bobbin lace patterns",
+          "doi": "https://doi.org/10.1080/17513472.2020.1752999",
+          "id": "https://openalex.org/W2980388321"
+        },
+        {
+          "date": "2016-03-18",
+          "title": "A Survey on Design Approaches to Circumvent Permanent Faults in Networks-on-Chip",
+          "doi": "https://doi.org/10.1145/2886781",
+          "id": "https://openalex.org/W2299736012"
+        },
+        {
+          "date": "2021-08-04",
+          "title": "Combinatorial Algorithms for Multidimensional Necklaces",
+          "doi": "https://doi.org/10.48550/arxiv.2108.01990",
+          "id": "https://openalex.org/W3213395639"
+        },
+        {
+          "date": "2021-05-03",
+          "title": "Coloring the Voronoi tessellation of lattices",
+          "doi": "https://doi.org/10.1112/jlms.12456",
+          "id": "https://openalex.org/W2963427030"
+        },
+        {
+          "date": "2018-09-04",
+          "title": "Lightweight and Side-channel Secure 4 × 4 S-Boxes from Cellular Automata Rules",
+          "doi": "https://doi.org/10.46586/tosc.v2018.i3.311-334",
+          "id": "https://openalex.org/W4248977144"
+        },
+        {
+          "date": "2006-01-01",
+          "title": "EXPLOITING SPARSENESS OF COMMUNICATION PATTERN S FOR THE DESIGN OF NETWORKS IN MASSIVELY PARAL LEL SUPERCOMPUTERS",
+          "doi": null,
+          "id": "https://openalex.org/W1500478926"
+        },
+        {
+          "date": "2018-06-05",
+          "title": "Survey and Taxonomy of Lossless Graph Compression and Space-Efficient Graph Representations",
+          "doi": "https://doi.org/10.48550/arxiv.1806.01799",
+          "id": "https://openalex.org/W2805674303"
+        },
+        {
+          "date": "2022-04-22",
+          "title": "Eigenvalues of Cayley Graphs",
+          "doi": "https://doi.org/10.37236/8569",
+          "id": "https://openalex.org/W2894294252"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "The general position problem: a survey",
+          "doi": "https://doi.org/10.26493/1855-3974.3625.8ef",
+          "id": "https://openalex.org/W7223505682"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "Accurate Localization of 2D Ultrasound Probes Using Outside-In Tracking For Scanning the Neonatal Hip",
+          "doi": null,
+          "id": "https://openalex.org/W7154678152"
+        },
+        {
+          "date": "2014-03-24",
+          "title": "Reticulados, projeções e aplicações à teoria da informação",
+          "doi": "https://doi.org/10.47749/t/unicamp.2014.928535",
+          "id": "https://openalex.org/W4206259512"
+        },
+        {
+          "date": "2000-01-01",
+          "title": "Properties of models for aperiodic solids",
+          "doi": null,
+          "id": "https://openalex.org/W1563202916"
+        },
+        {
+          "date": "2018-07-01",
+          "title": "Chinese Society of Allergy Guidelines for Diagnosis and Treatment of Allergic Rhinitis",
+          "doi": "https://doi.org/10.4168/aair.2018.10.4.300",
+          "id": "https://openalex.org/W2809132731"
+        },
+        {
+          "date": "2026-06-16",
+          "title": "The Information-Optimality Perspective",
+          "doi": "https://doi.org/10.5281/zenodo.20715909",
+          "id": "https://openalex.org/W7164933505"
+        },
+        {
+          "date": "2024-11-04",
+          "title": "Robust Somatic Copy Number Estimation using Coarse-to-fine Segmentation",
+          "doi": "https://doi.org/10.2174/0115748936312589240910071837",
+          "id": "https://openalex.org/W4404047929"
+        },
+        {
+          "date": "2015-03-11",
+          "title": "Algebraic And Geometric Methods In Enumerative Combinatorics",
+          "doi": "https://doi.org/10.1201/b18255-6",
+          "id": "https://openalex.org/W2497044536"
+        }
+      ]
+    }
+  ]
+}

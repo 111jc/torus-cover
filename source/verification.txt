@@ -1,0 +1,134 @@
+Clean source reproduction. The staging copy contained no .lake directory.
+$ C:\Users\L\AppData\Local\codex-math-tools\lean-4.19.0-windows\bin\lean.EXE --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+$ C:\Users\L\AppData\Local\codex-math-tools\lean-4.19.0-windows\bin\lake.EXE build
+✔ [2/12] Built Formal.Product
+✔ [3/12] Built Formal.Geometry
+✔ [4/12] Built Formal.Checker
+✔ [5/12] Built Formal.Hamming
+✔ [6/12] Built Formal.Rectangle
+✔ [7/12] Built Formal.N5R1
+✔ [8/12] Built Formal.N5R2
+✔ [9/12] Built Formal.N6R2
+✔ [10/12] Built Formal.N6R1
+ℹ [11/12] Built TorusCover
+info: .\.\.\.\TorusCover.lean:44:0: 'TorusCover.private_product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\TorusCover.lean:45:0: 'TorusCover.exact_local_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\TorusCover.lean:46:0: 'TorusCover.exact_radii' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\TorusCover.lean:47:0: 'TorusCover.areaN5R1' depends on axioms: [propext]
+info: .\.\.\.\TorusCover.lean:48:0: 'TorusCover.areaN5R2' depends on axioms: [propext]
+info: .\.\.\.\TorusCover.lean:49:0: 'TorusCover.areaN6R1' depends on axioms: [propext]
+info: .\.\.\.\TorusCover.lean:50:0: 'TorusCover.areaN6R2' depends on axioms: [propext]
+Build completed successfully.
+$ C:\Users\L\AppData\Local\codex-math-tools\lean-4.19.0-windows\bin\lake.EXE env lean -t 0 TorusCover.lean
+'TorusCover.private_product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCover.exact_local_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCover.exact_radii' depends on axioms: [propext, Quot.sound]
+'TorusCover.areaN5R1' depends on axioms: [propext]
+'TorusCover.areaN5R2' depends on axioms: [propext]
+'TorusCover.areaN6R1' depends on axioms: [propext]
+'TorusCover.areaN6R2' depends on axioms: [propext]
+$ C:\Users\L\AppData\Local\codex-math-tools\lean-4.19.0-windows\bin\lake.EXE env lean --run Replay.lean
+Replayed 121 safe total declarations over Init and Std.
+Verified 7 named conclusions. Added safe axioms: 0.
+Compiler-only unsafe/partial declarations excluded: 794.
+$ C:\Users\L\AppData\Local\Programs\Python\Python313\python.exe verify_arrays.py
+{
+  "arrays": [
+    {
+      "window": "2x5",
+      "radius": 1,
+      "shape": "29x5",
+      "area": 145,
+      "targets": 1024,
+      "distinct_windows": 145,
+      "exact_distance_counts": [
+        145,
+        879
+      ],
+      "window_multiplicities": {
+        "1": 145
+      }
+    },
+    {
+      "window": "2x5",
+      "radius": 2,
+      "shape": "8x5",
+      "area": 40,
+      "targets": 1024,
+      "distinct_windows": 40,
+      "exact_distance_counts": [
+        40,
+        360,
+        624
+      ],
+      "window_multiplicities": {
+        "1": 40
+      }
+    },
+    {
+      "window": "2x6",
+      "radius": 1,
+      "shape": "101x6",
+      "area": 606,
+      "targets": 4096,
+      "distinct_windows": 596,
+      "exact_distance_counts": [
+        596,
+        3500
+      ],
+      "window_multiplicities": {
+        "1": 588,
+        "2": 6,
+        "3": 2
+      }
+    },
+    {
+      "window": "2x6",
+      "radius": 2,
+      "shape": "19x6",
+      "area": 114,
+      "targets": 4096,
+      "distinct_windows": 111,
+      "exact_distance_counts": [
+        111,
+        1266,
+        2719
+      ],
+      "window_multiplicities": {
+        "1": 108,
+        "2": 3
+      }
+    },
+    {
+      "window": "2x7",
+      "radius": 2,
+      "shape": "40x7",
+      "area": 280,
+      "targets": 16384,
+      "distinct_windows": 256,
+      "exact_distance_counts": [
+        256,
+        3584,
+        12544
+      ],
+      "window_multiplicities": {
+        "1": 252,
+        "7": 4
+      }
+    }
+  ],
+  "hamming_structure": {
+    "code_size": 16,
+    "minimum_distance": 3,
+    "ordered_pairs": 256,
+    "orbit_sizes": {
+      "1": 4,
+      "7": 36
+    },
+    "single_row_deletions_with_counterexample": 40
+  }
+}
+All five row lists agree across JSON and Lean. All five distance profiles reproduced.
+
+All four local-search seeds reproduced the published rows with GCC/libstdc++.

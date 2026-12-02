@@ -1,0 +1,32 @@
+\usepackage[a4paper,left=26mm,right=26mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,amssymb,amsthm,booktabs,graphicx,array}
+\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}}%
+  {\setCJKmainfont[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{pdfauthor={梁家聪 (Jiacong Liang)},pdfkeywords={de Bruijn covering arrays, Hamming code, toroidal windows, Lean 4}}
+\setlength{\emergencystretch}{1.7em}
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\rhoR}{\rho}
+\newcommand{\ident}[1]{\texttt{\detokenize{#1}}}
+\newtheoremstyle{research}{7pt}{4pt}{\normalfont}{}{\bfseries}{.}{0.6em}{}
+\theoremstyle{research}
+\newcommand{\tablebody}{
+  $2\times5$&1&$29\times5$&145&396\\
+  $2\times5$&2&$8\times5$&40&57\\
+  $2\times6$&1&$101\times6$&606&1170\\
+  $2\times6$&2&$19\times6$&114&156\\
+  $2\times7$&2&$40\times7$&280&506\\}
+\newcommand{\distbody}{
+  $2\times5$&1&$145$&$879$&---\\
+  $2\times5$&2&$40$&$360$&$624$\\
+  $2\times6$&1&$596$&$3500$&---\\
+  $2\times6$&2&$111$&$1266$&$2719$\\
+  $2\times7$&2&$256$&$3584$&$12544$\\}
